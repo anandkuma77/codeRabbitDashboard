@@ -7,9 +7,9 @@
   "has_config_total": 8,
   "has_reviews_total": 32,
   "total_prs_reviewed": 1213,
-  "total_coderabbit_first_reviews": 570,
-  "coderabbit_first_review_pct": 47.0,
-  "last_updated": "2026-12-24T05:18:51.892143Z",
+  "total_coderabbit_first_reviews": 550,
+  "coderabbit_first_review_pct": 45.3,
+  "last_updated": "2026-12-24T20:23:24.958941Z",
   "repos": [
     {
       "name": "okd",
@@ -27,7 +27,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:02:46.291017Z"
+      "last_updated": "2026-12-24T19:07:41.499652Z"
     },
     {
       "name": "okd-web",
@@ -45,7 +45,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:04:24.933327Z"
+      "last_updated": "2026-12-24T19:09:14.758694Z"
     },
     {
       "name": "okderators-catalog-index",
@@ -63,7 +63,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:05:51.974454Z"
+      "last_updated": "2026-12-24T19:10:40.684050Z"
     },
     {
       "name": "dev-scripts",
@@ -81,7 +81,7 @@
       "coderabbit_first_review_count": 11,
       "coderabbit_first_review_pct": 91.7,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:08:06.653567Z"
+      "last_updated": "2026-12-24T19:12:48.928801Z"
     },
     {
       "name": "terraform-provider-ironic",
@@ -99,7 +99,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:09:32.751813Z"
+      "last_updated": "2026-12-24T19:14:12.330288Z"
     },
     {
       "name": "baremetal-operator",
@@ -117,7 +117,7 @@
       "coderabbit_first_review_count": 22,
       "coderabbit_first_review_pct": 52.4,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:11:28.579755Z"
+      "last_updated": "2026-12-24T19:16:03.396951Z"
     },
     {
       "name": "cloud-provider-powervs",
@@ -135,7 +135,7 @@
       "coderabbit_first_review_count": 19,
       "coderabbit_first_review_pct": 46.3,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:13:29.570739Z"
+      "last_updated": "2026-12-24T19:17:58.281419Z"
     },
     {
       "name": "cluster-api-provider-baremetal",
@@ -153,7 +153,7 @@
       "coderabbit_first_review_count": 9,
       "coderabbit_first_review_pct": 25.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:15:06.501392Z"
+      "last_updated": "2026-12-24T19:19:35.367554Z"
     },
     {
       "name": "cluster-api-provider-metal3",
@@ -171,7 +171,7 @@
       "coderabbit_first_review_count": 10,
       "coderabbit_first_review_pct": 37.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:17:04.217752Z"
+      "last_updated": "2026-12-24T19:21:37.725986Z"
     },
     {
       "name": "cluster-baremetal-operator",
@@ -189,7 +189,7 @@
       "coderabbit_first_review_count": 25,
       "coderabbit_first_review_pct": 50.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:19:18.498417Z"
+      "last_updated": "2026-12-24T19:23:46.144249Z"
     },
     {
       "name": "image-customization-controller",
@@ -207,7 +207,7 @@
       "coderabbit_first_review_count": 15,
       "coderabbit_first_review_pct": 46.9,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:20:46.741667Z"
+      "last_updated": "2026-12-24T19:25:18.091717Z"
     },
     {
       "name": "installer",
@@ -221,11 +221,11 @@
       "has_config": true,
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
-      "coderabbit_pr_count": 37,
-      "coderabbit_first_review_count": 20,
-      "coderabbit_first_review_pct": 54.1,
+      "coderabbit_pr_count": 36,
+      "coderabbit_first_review_count": 18,
+      "coderabbit_first_review_pct": 50.0,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:22:59.720714Z"
+      "last_updated": "2026-12-24T19:27:36.150876Z"
     },
     {
       "name": "ironic-agent-image",
@@ -243,7 +243,7 @@
       "coderabbit_first_review_count": 8,
       "coderabbit_first_review_pct": 25.8,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:24:21.339159Z"
+      "last_updated": "2026-12-24T19:28:59.142658Z"
     },
     {
       "name": "ironic-image",
@@ -261,7 +261,7 @@
       "coderabbit_first_review_count": 22,
       "coderabbit_first_review_pct": 56.4,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:26:06.822772Z"
+      "last_updated": "2026-12-24T19:30:43.508457Z"
     },
     {
       "name": "ironic-rhcos-downloader",
@@ -279,7 +279,7 @@
       "coderabbit_first_review_count": 2,
       "coderabbit_first_review_pct": 25.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:27:28.001676Z"
+      "last_updated": "2026-12-24T19:32:05.114042Z"
     },
     {
       "name": "ironic-standalone-operator",
@@ -297,7 +297,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:28:15.379557Z"
+      "last_updated": "2026-12-24T19:32:49.507318Z"
     },
     {
       "name": "ironic-static-ip-manager",
@@ -315,7 +315,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:29:29.905094Z"
+      "last_updated": "2026-12-24T19:34:02.870405Z"
     },
     {
       "name": "machine-os-images",
@@ -333,7 +333,7 @@
       "coderabbit_first_review_count": 7,
       "coderabbit_first_review_pct": 21.9,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:30:54.173851Z"
+      "last_updated": "2026-12-24T19:35:22.835715Z"
     },
     {
       "name": "multiarch-tuning-operator",
@@ -351,7 +351,7 @@
       "coderabbit_first_review_count": 33,
       "coderabbit_first_review_pct": 91.7,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:32:27.034390Z"
+      "last_updated": "2026-12-24T19:36:58.960447Z"
     },
     {
       "name": "oc-mirror",
@@ -366,10 +366,10 @@
       "config_file": null,
       "has_coderabbit_reviews": true,
       "coderabbit_pr_count": 50,
-      "coderabbit_first_review_count": 20,
-      "coderabbit_first_review_pct": 40.0,
+      "coderabbit_first_review_count": 22,
+      "coderabbit_first_review_pct": 44.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:34:44.684564Z"
+      "last_updated": "2026-12-24T19:39:16.544320Z"
     },
     {
       "name": "openstack-ironic",
@@ -387,7 +387,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:36:09.609725Z"
+      "last_updated": "2026-12-24T19:40:45.525438Z"
     },
     {
       "name": "openstack-ironic-inspector",
@@ -405,7 +405,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:37:26.445932Z"
+      "last_updated": "2026-12-24T19:42:02.848911Z"
     },
     {
       "name": "openstack-ironic-lib",
@@ -423,7 +423,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:38:39.626467Z"
+      "last_updated": "2026-12-24T19:43:19.886193Z"
     },
     {
       "name": "openstack-ironic-python-agent",
@@ -441,7 +441,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:39:57.494727Z"
+      "last_updated": "2026-12-24T19:44:36.852972Z"
     },
     {
       "name": "openstack-sushy",
@@ -459,7 +459,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:41:15.758360Z"
+      "last_updated": "2026-12-24T19:45:49.727155Z"
     },
     {
       "name": "provider-certification-plugins",
@@ -473,11 +473,11 @@
       "has_config": false,
       "config_file": null,
       "has_coderabbit_reviews": true,
-      "coderabbit_pr_count": 21,
-      "coderabbit_first_review_count": 19,
-      "coderabbit_first_review_pct": 90.5,
+      "coderabbit_pr_count": 22,
+      "coderabbit_first_review_count": 20,
+      "coderabbit_first_review_pct": 90.9,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:43:00.454702Z"
+      "last_updated": "2026-12-24T19:47:31.668606Z"
     },
     {
       "name": "provider-certification-tool",
@@ -495,7 +495,7 @@
       "coderabbit_first_review_count": 32,
       "coderabbit_first_review_pct": 100.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:44:48.361324Z"
+      "last_updated": "2026-12-24T19:49:22.834813Z"
     },
     {
       "name": "edge-hiring",
@@ -513,7 +513,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:44:50.307154Z"
+      "last_updated": "2026-12-24T19:49:25.144649Z"
     },
     {
       "name": "edge-tooling",
@@ -527,11 +527,11 @@
       "has_config": true,
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
-      "coderabbit_pr_count": 41,
-      "coderabbit_first_review_count": 39,
-      "coderabbit_first_review_pct": 95.1,
+      "coderabbit_pr_count": 42,
+      "coderabbit_first_review_count": 40,
+      "coderabbit_first_review_pct": 95.2,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:46:42.320307Z"
+      "last_updated": "2026-12-24T19:51:27.490607Z"
     },
     {
       "name": "ocpve-toolbox",
@@ -549,7 +549,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T04:46:44.367392Z"
+      "last_updated": "2026-12-24T19:51:29.881421Z"
     },
     {
       "name": "two-node-toolbox",
@@ -567,7 +567,7 @@
       "coderabbit_first_review_count": 26,
       "coderabbit_first_review_pct": 68.4,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:48:32.949551Z"
+      "last_updated": "2026-12-24T19:53:24.259699Z"
     },
     {
       "name": "ansible-operator-plugins",
@@ -585,7 +585,7 @@
       "coderabbit_first_review_count": 25,
       "coderabbit_first_review_pct": 50.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:50:46.263186Z"
+      "last_updated": "2026-12-24T19:55:39.463607Z"
     },
     {
       "name": "cert-manager-operator",
@@ -603,7 +603,7 @@
       "coderabbit_first_review_count": 20,
       "coderabbit_first_review_pct": 40.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T04:52:58.794712Z"
+      "last_updated": "2026-12-24T19:57:53.968459Z"
     },
     {
       "name": "external-secrets-operator",
@@ -617,11 +617,11 @@
       "has_config": true,
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
-      "coderabbit_pr_count": 41,
-      "coderabbit_first_review_count": 18,
-      "coderabbit_first_review_pct": 43.9,
+      "coderabbit_pr_count": 40,
+      "coderabbit_first_review_count": 17,
+      "coderabbit_first_review_pct": 42.5,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:54:47.048613Z"
+      "last_updated": "2026-12-24T19:59:42.514708Z"
     },
     {
       "name": "lvm-operator",
@@ -636,10 +636,10 @@
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
       "coderabbit_pr_count": 50,
-      "coderabbit_first_review_count": 7,
-      "coderabbit_first_review_pct": 14.0,
+      "coderabbit_first_review_count": 1,
+      "coderabbit_first_review_pct": 2.0,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:56:59.456393Z"
+      "last_updated": "2026-12-24T20:01:53.718764Z"
     },
     {
       "name": "microshift",
@@ -654,10 +654,10 @@
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
       "coderabbit_pr_count": 50,
-      "coderabbit_first_review_count": 7,
-      "coderabbit_first_review_pct": 14.0,
+      "coderabbit_first_review_count": 5,
+      "coderabbit_first_review_pct": 10.0,
       "category": "fully_active",
-      "last_updated": "2026-12-24T04:59:04.416056Z"
+      "last_updated": "2026-12-24T20:04:09.007784Z"
     },
     {
       "name": "ocp-release-operator-sdk",
@@ -672,10 +672,10 @@
       "config_file": null,
       "has_coderabbit_reviews": true,
       "coderabbit_pr_count": 49,
-      "coderabbit_first_review_count": 21,
-      "coderabbit_first_review_pct": 42.9,
+      "coderabbit_first_review_count": 22,
+      "coderabbit_first_review_pct": 44.9,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:01:18.163215Z"
+      "last_updated": "2026-12-24T20:06:17.493307Z"
     },
     {
       "name": "secrets-store-csi-driver",
@@ -693,7 +693,7 @@
       "coderabbit_first_review_count": 16,
       "coderabbit_first_review_pct": 43.2,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:03:09.854842Z"
+      "last_updated": "2026-12-24T20:08:06.544164Z"
     },
     {
       "name": "secrets-store-csi-driver-operator",
@@ -711,7 +711,7 @@
       "coderabbit_first_review_count": 15,
       "coderabbit_first_review_pct": 38.5,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:05:02.281003Z"
+      "last_updated": "2026-12-24T20:09:58.655030Z"
     },
     {
       "name": "spire-operator",
@@ -729,7 +729,7 @@
       "coderabbit_first_review_count": 15,
       "coderabbit_first_review_pct": 30.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:07:57.654188Z"
+      "last_updated": "2026-12-24T20:12:37.149216Z"
     },
     {
       "name": "topolvm",
@@ -747,7 +747,7 @@
       "coderabbit_first_review_count": 0,
       "coderabbit_first_review_pct": 0,
       "category": "not_configured",
-      "last_updated": "2026-12-24T05:10:04.656933Z"
+      "last_updated": "2026-12-24T20:14:42.780330Z"
     },
     {
       "name": "must-gather",
@@ -765,7 +765,7 @@
       "coderabbit_first_review_count": 19,
       "coderabbit_first_review_pct": 44.2,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:12:06.128811Z"
+      "last_updated": "2026-12-24T20:16:48.317684Z"
     },
     {
       "name": "must-gather-operator",
@@ -783,7 +783,7 @@
       "coderabbit_first_review_count": 25,
       "coderabbit_first_review_pct": 50.0,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:14:23.693231Z"
+      "last_updated": "2026-12-24T20:18:59.892046Z"
     },
     {
       "name": "hypershift",
@@ -798,10 +798,10 @@
       "config_file": ".coderabbit.yaml",
       "has_coderabbit_reviews": true,
       "coderabbit_pr_count": 50,
-      "coderabbit_first_review_count": 28,
-      "coderabbit_first_review_pct": 56.0,
+      "coderabbit_first_review_count": 14,
+      "coderabbit_first_review_pct": 28.0,
       "category": "fully_active",
-      "last_updated": "2026-12-24T05:16:36.042412Z"
+      "last_updated": "2026-12-24T20:21:13.958661Z"
     },
     {
       "name": "machine-api-operator",
@@ -819,7 +819,7 @@
       "coderabbit_first_review_count": 15,
       "coderabbit_first_review_pct": 31.2,
       "category": "reviewing_no_config",
-      "last_updated": "2026-12-24T05:18:51.891188Z"
+      "last_updated": "2026-12-24T20:23:24.958295Z"
     }
   ]
 }
